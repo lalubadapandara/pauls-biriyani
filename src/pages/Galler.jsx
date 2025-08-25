@@ -1,7 +1,7 @@
 function Home() {
   return (
-    <div className="h-screen bg-blue-500 flex items-center justify-center text-white text-4xl font-bold">
-      Home – Welcome to Paul’s Biriyani
+    <div className="h-screen bg-red-200 flex items-center justify-center text-white text-4xl font-bold">
+      Gallery Of Paul's Biriayani
     </div>
   );
 }
